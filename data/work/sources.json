@@ -1,0 +1,44 @@
+{
+ "sources": [
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q1.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q1.xlsx",
+   "page": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "sha256": "f0ddd57b2ccd668dba774b73060c26ea5a2dffbd21d6073b42df1bc291660727",
+   "bytes": 60623403,
+   "rows": 82477
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q2.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q2.xlsx",
+   "page": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "sha256": "f83934abf4c9d7d58380def574dbbc153769dbfd5340c60870dcca8583843eb5",
+   "bytes": 81161043,
+   "rows": 121912
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q3.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q3.xlsx",
+   "page": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "sha256": "9bb7750ad32762b132f939e935052ba162c0979a578e97e42d1366c5e1308da3",
+   "bytes": 122427255,
+   "rows": 230263
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q4.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q4.xlsx",
+   "page": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "sha256": "525a090def156e650a33797dde22bcb2307f51bf6b1b46a52ef84cb01af67c03",
+   "bytes": 80152538,
+   "rows": 119207
+  }
+ ],
+ "filter_counts": {
+  "rows_read": 553859,
+  "kept": 530264,
+  "dropped_part_time": 10815,
+  "dropped_not_certified": 12115,
+  "dropped_wage_implausible": 413,
+  "dropped_no_title_or_employer": 252
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "sources": [
+  {
+   "file": "LCA_Disclosure_Data_FY2020_Q1.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2020_Q1.xlsx",
+   "sha256": "81eadae9c98270ff7ad805f5c18e8bf1f701c89f724d692814f6d9857ac97669",
+   "bytes": 77684295,
+   "rows": 112017
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2020_Q2.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2020_Q2.xlsx",
+   "sha256": "b6f48f0a34f79cc88d4eab399d88089c8fc96f860bfd5f86efc4f8e4d61877f1",
+   "bytes": 76770119,
+   "rows": 157173
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2020_Q3.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2020_Q3.xlsx",
+   "sha256": "7cbe8a317254bbff2a3e50b2895cd0fdf84c0fb082289b9355999ef95ea74030",
+   "bytes": 93269505,
+   "rows": 190749
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2020_Q4.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2020_Q4.xlsx",
+   "sha256": "a2226a54a083884d640ce203d78e5abd78ecbbdac69002e762816b3324eb4112",
+   "bytes": 56042772,
+   "rows": 117395
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2021_Q1.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2021_Q1.xlsx",
+   "sha256": "2c78f5c51a66e92aa32be81e5e8d2b55680cc9e7324ac384f8198ff7398f54ca",
+   "bytes": 59677180,
+   "rows": 80622
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2021_Q2.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2021_Q2.xlsx",
+   "sha256": "b8d00413afb250e2a9a500ce438c68f4636d50bbf39016174a1dadc9050f5b5a",
+   "bytes": 164947430,
+   "rows": 213481
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2021_Q3.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2021_Q3.xlsx",
+   "sha256": "8831a35fd26e02f24442fd256d5ad5b73d136549c151e1fa19ddf3b4f0944c4c",
+   "bytes": 289711469,
+   "rows": 405626
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2021_Q4.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2021_Q4.xlsx",
+   "sha256": "02bc4e046a251ce61b6f0790d2f4ff1dc07758ec3a39bee0c6b5d58003840051",
+   "bytes": 96581991,
+   "rows": 126576
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2022_Q1.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2022_Q1.xlsx",
+   "sha256": "4bf41232b0fff6805675d11d5504b5cbbc99ce10ae5d5efaa6f603041b670dc5",
+   "bytes": 56201621,
+   "rows": 120306
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2022_Q2.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2022_Q2.xlsx",
+   "sha256": "fe1b5fa2e7559388df25dc3d1c3d97d8cd80753cd9e4ac9c23791fa15caf9256",
+   "bytes": 71117904,
+   "rows": 151603
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2022_Q3.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2022_Q3.xlsx",
+   "sha256": "d1b82f549d772d71254933490a573e4bbd6d767245f290b4d4decd1ab6a0a120",
+   "bytes": 109474099,
+   "rows": 235530
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2022_Q4.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2022_Q4.xlsx",
+   "sha256": "4b6ee1656fc7f59fb6f4314f3e7a31439c971d06994554b16307bbd96a35618e",
+   "bytes": 56112204,
+   "rows": 118645
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2023_Q1.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2023_Q1.xlsx",
+   "sha256": "ddd9ef471d50c98c17c9582ecd9206c0145d6b71dcfb94d0c2f01bebf114a5d5",
+   "bytes": 78345296,
+   "rows": 98735
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2023_Q2.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2023_Q2.xlsx",
+   "sha256": "e97120dbd5f721bf3f200689d652830b8aa11fb37c36ab64423bde5678d3b9c5",
+   "bytes": 147116799,
+   "rows": 231544
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2023_Q3.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2023_Q3.xlsx",
+   "sha256": "ab4c36b9808c5f594dd5df56f16b59a1da62a2926436c5190d2d62902bb832eb",
+   "bytes": 116714625,
+   "rows": 186389
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2023_Q4.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2023_Q4.xlsx",
+   "sha256": "a070600b44add357335c159109bd1747e6a683b95acb985e464f0fefbbb5561c",
+   "bytes": 86344292,
+   "rows": 127939
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2024_Q1.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2024_Q1.xlsx",
+   "sha256": "7071a06025f54bf639c0fa6a899e2560e5789e9d6ba0ace63372e8c902f32303",
+   "bytes": 53396442,
+   "rows": 99692
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2024_Q2.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2024_Q2.xlsx",
+   "sha256": "30546d3b5367534e82912691aaea0b0d0cde34f081a517857f6fd3518040ea24",
+   "bytes": 65882141,
+   "rows": 123978
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2024_Q3.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2024_Q3.xlsx",
+   "sha256": "bb61afdac6e1f68dba752d3ec39f6cc587de40fcf6326a18b1b8f13083067334",
+   "bytes": 133259010,
+   "rows": 216470
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2024_Q4.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2024_Q4.xlsx",
+   "sha256": "23bc116e679e7ff10b9ac947dc4faf7942ae59ef1c3ffb5a10be61c4ae31ba30",
+   "bytes": 83056843,
+   "rows": 120897
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2025_Q1.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q1.xlsx",
+   "sha256": "17c08eccf8b2d543f502553f502b8165d85e3e93d86de6f7dbaed3e87c86911d",
+   "bytes": 87690398,
+   "rows": 107414
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2025_Q2.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q2.xlsx",
+   "sha256": "bc5aaf90fa89ee2666757fe8b065ae95a8b40dde785df04adba226b4fb388d30",
+   "bytes": 106951050,
+   "rows": 132133
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2025_Q3.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q3.xlsx",
+   "sha256": "fcabedf38c8cc3036334b7d38981878d29afb3d8ad7455ec12f127ed091a0d5e",
+   "bytes": 143867250,
+   "rows": 238425
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2025_Q4.xlsx",
+   "url": "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY2025_Q4.xlsx",
+   "sha256": "81ebf97d471014b91ae685cb7eb505369d7c80af2de67944ddd7531814976370",
+   "bytes": 79134156,
+   "rows": 118580
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q1.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q1.xlsx",
+   "sha256": "f0ddd57b2ccd668dba774b73060c26ea5a2dffbd21d6073b42df1bc291660727",
+   "bytes": 60623403,
+   "rows": 82477
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q2.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q2.xlsx",
+   "sha256": "f83934abf4c9d7d58380def574dbbc153769dbfd5340c60870dcca8583843eb5",
+   "bytes": 81161043,
+   "rows": 121912
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q3.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q3.xlsx",
+   "sha256": "9bb7750ad32762b132f939e935052ba162c0979a578e97e42d1366c5e1308da3",
+   "bytes": 122427255,
+   "rows": 230263
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q4.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q4.xlsx",
+   "sha256": "525a090def156e650a33797dde22bcb2307f51bf6b1b46a52ef84cb01af67c03",
+   "bytes": 80152538,
+   "rows": 119207
+  }
+ ],
+ "filter_counts": {
+  "2020": {
+   "rows_read": 577334,
+   "kept": 550882,
+   "dropped_part_time": 10369,
+   "dropped_wage_implausible": 414,
+   "dropped_not_certified": 14975,
+   "dropped_no_title_or_employer": 208,
+   "dropped_no_us_worksite_or_date": 486
+  },
+  "2021": {
+   "rows_read": 826305,
+   "kept": 498732,
+   "dropped_part_time": 7796,
+   "dropped_no_title_or_employer": 167,
+   "dropped_wage_implausible": 26,
+   "dropped_no_us_worksite_or_date": 514,
+   "dropped_duplicate_case": 306433,
+   "dropped_not_certified": 12637
+  },
+  "2022": {
+   "rows_read": 626084,
+   "kept": 581656,
+   "dropped_part_time": 7625,
+   "dropped_no_title_or_employer": 218,
+   "dropped_no_us_worksite_or_date": 742,
+   "dropped_duplicate_case": 21231,
+   "dropped_not_certified": 14527,
+   "dropped_wage_implausible": 85
+  },
+  "2023": {
+   "rows_read": 644607,
+   "kept": 499550,
+   "dropped_part_time": 7482,
+   "dropped_no_us_worksite_or_date": 768,
+   "dropped_no_title_or_employer": 180,
+   "dropped_wage_implausible": 140,
+   "dropped_duplicate_case": 124335,
+   "dropped_not_certified": 12152
+  },
+  "2024": {
+   "rows_read": 561037,
+   "dropped_duplicate_case": 22824,
+   "dropped_not_certified": 13589,
+   "kept": 513886,
+   "dropped_part_time": 9191,
+   "dropped_no_us_worksite_or_date": 878,
+   "dropped_no_title_or_employer": 205,
+   "dropped_wage_implausible": 464
+  },
+  "2025": {
+   "rows_read": 596552,
+   "dropped_not_certified": 13432,
+   "kept": 548849,
+   "dropped_part_time": 10326,
+   "dropped_wage_implausible": 1097,
+   "dropped_no_us_worksite_or_date": 1039,
+   "dropped_duplicate_case": 21585,
+   "dropped_no_title_or_employer": 224
+  },
+  "2026": {
+   "rows_read": 553859,
+   "dropped_duplicate_case": 23897,
+   "kept": 506089,
+   "dropped_not_certified": 12115,
+   "dropped_no_us_worksite_or_date": 758,
+   "dropped_part_time": 10383,
+   "dropped_wage_implausible": 373,
+   "dropped_no_title_or_employer": 244
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "filings": 3597474,
+ "outside_quarters": 102170,
+ "new_york_county_from_zip": 7410,
+ "new_york_county_missing": 33,
+ "set_aside_local_law": 46221,
+ "set_aside_unresolved_new_york": 30,
+ "names_with_several_tax_ids": [
+  1323,
+  125982
+ ],
+ "tax_ids_with_several_names": [
+  4682,
+  389439
+ ],
+ "filings_with_tax_id": 1478645
+}

@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="en" class="loading">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rung: what the next level pays</title>
+<meta name="description" content="Pay by job level and employer in certified U.S. Department of Labor wage filings, and what changed in those filings around twelve state and city pay-range laws.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M2 17h5v-5h5V7h6' fill='none' stroke='%230a5c70' stroke-width='2.5' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@400&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="shell">
+    <a class="brand" href="#top" aria-label="Rung home">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 17h5v-5h5V7h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></svg>
+      Rung
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#laws">Laws</a>
+      <a href="#ladders">Ladders</a>
+      <a href="#compare">Across employers</a>
+      <a href="#positions">Positions</a>
+      <a href="#context">Research</a>
+      <a href="#method">Method</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <noscript><p class="shell note">This page draws its figures and tables with JavaScript. Without it, the numbers are in <a href="data/meta.json">the build record</a> and in <a href="https://github.com/SimplyDose/rung/blob/main/docs/LAWS.md">the law study document</a>.</p></noscript>
+  <section class="hero">
+    <div class="shell">
+      <div class="stack">
+        <h1 class="rise">What does the next level pay?</h1>
+        <p class="lead rise">Rung reads Labor Condition Applications, the wage filings U.S. employers make for H-1B, H-1B1 and E-3 workers. In <span data-meta="filings">530,264</span> certified filings decided in fiscal year 2026, the median gap between neighboring job levels at one employer is <span data-meta="step-median">17.1</span>%, across <span data-meta="steps">740</span> steps at <span data-meta="ladder-employers">271</span> employers. In <span data-law="filings">3,597,474</span> filings received since 2019, around ten of the <a href="#laws">twelve pay-range laws</a> studied, the change inside employers in how often a filing states a wage range is matched by states without a law; California's is the main exception.</p>
+      </div>
+      <figure class="asset rise" id="hero-figure">
+        <div class="frame">
+          <div class="figure-head">
+            <div>
+              <strong><span data-meta="ladders">541</span> pay ladders</strong><span class="muted">one line for each employer and job family</span>
+              <p class="field-now" aria-live="polite"><span class="swatch"></span><b id="field-employer">Amazon.com Services LLC</b><span class="muted" id="field-family">Software Development Engineer</span></p>
+            </div>
+            <button class="btn btn-secondary" id="field-open" type="button">Open this ladder</button>
+          </div>
+          <svg id="field" class="field-chart" tabindex="0" role="group" aria-label="Every pay ladder in the filings on one wage axis. Use the left and right arrow keys to move between ladders and Enter to open one."></svg>
+        </div>
+        <figcaption class="muted">All <span data-meta="ladders">541</span> ladders at <span data-meta="ladder-employers">271</span> employers, side by side. Each vertical line is one employer's ladder for one job family, with a mark at the median filed wage of every level. The wage axis is logarithmic, so equal heights are equal percentage steps. Point at or tap any ladder, or use the arrow keys, to read it.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="steps">
+    <div class="shell split">
+      <div class="section-head">
+        <h2>Between neighboring levels, the median gap is <span class="num" data-meta="step-median">17.1</span>%.</h2>
+        <p class="lead">Across <span class="num" data-meta="steps">740</span> steps between neighboring levels at <span class="num" data-meta="ladder-employers">271</span> employers, half fall between <span class="num" data-meta="step-p25">11.8</span>% and <span class="num" data-meta="step-p75">23.6</span>%. Resampling employers, holding the qualifying ladders fixed, puts the median between <span data-meta="ci-lo">16.2</span>% and <span data-meta="ci-hi">18.0</span>% (95% interval). The median stays between <span data-meta="rob-lo">16.6</span>% and <span data-meta="rob-hi">17.9</span>% under <span data-meta="rob-n">thirteen</span> other specifications, including one that drops every filing equal to its reported prevailing wage. Built only from new-employment filings it is <span data-meta="rob-new">19.6</span>% on <span data-meta="rob-new-n">153</span> steps, but those same steps are already <span data-meta="rob-new-same">18.7</span>% in all filings, so most of that difference is which steps qualify. This is a gap between two groups of filings in one year, not one person's raise. The table is under Method.</p>
+      </div>
+      <figure>
+        <svg id="histogram" class="histogram" role="img" aria-label="Distribution of pay steps between adjacent levels"></svg>
+        <figcaption class="muted">Pay step between neighboring levels, in 5-point bins. The marked bin holds the median.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="grid">
+    <div class="shell split">
+      <figure>
+        <svg id="grid-chart" class="scatter" role="img" aria-label="Each pay step plotted against the step in the prevailing wage for the same two levels"></svg>
+        <figcaption class="muted">One dot for each of <span data-meta="grid-n">740</span> steps. Across: the step in the reported prevailing wage between the two levels. Up: the step in the offered wage. Solid dots on the line have the same step in both. Hollow dots lie beyond the axes and are drawn at the edge.</figcaption>
+      </figure>
+      <div class="section-head">
+        <h2>The steps track the reported prevailing wage.</h2>
+        <p class="lead">Every filing also reports a prevailing wage for the job, place and wage level, and the offered wage may not be below it. Rebuilt from that number, the median step is <span data-meta="grid-floor">18.4</span>%, against <span data-meta="step-median">17.1</span>% in the offered wage, and across steps the two have a correlation of <span data-meta="grid-corr">0.65</span>.</p>
+        <p class="lead">The medians agree more than the individual steps do. A typical step differs from its prevailing-wage step by <span data-meta="grid-abs">5.2</span> points. In the third of steps with the largest share of filings equal to the prevailing wage, <span data-meta="grid-high-within">78.1</span>% are within 5 points of it, which is partly mechanical. In the third with the smallest share, <span data-meta="grid-low-within">32.9</span>% are.</p>
+        <p class="lead">So these ladders are spaced, on average, like the prevailing wages filed with them. A prevailing wage depends on wage level, occupation and place, and this comparison holds none of them fixed. The filings cannot separate a wage floor that shapes what employers file from pay differences that both numbers follow. Setting these ladders beside the same employers' payroll would be a first check, not a full answer.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="laws">
+    <div class="shell">
+      <div class="section-head">
+        <h2>In the six months after California's pay-range law took effect, about two dozen employers based there switched their filings to wage ranges, and <span data-law="out-mostly">five</span> of the <span data-law="out-enough">six</span> with enough filings in states without such a law stated ranges on over 80% of those too.</h2>
+      </div>
+
+      <div class="law-first">
+        <p class="lead">From 2021 to 2025, ten states, the District of Columbia and New York City began to require pay information in covered job postings. A Labor Condition Application is not a posting, but the employer must give notice of each one, stating the wages offered: to the workers' bargaining representative or, where there is none, at the place of employment, by a notice posted for ten days or sent directly to the workers in that occupation (<a href="https://www.law.cornell.edu/cfr/text/20/655.734" rel="noopener">20 CFR 655.734</a>). For <span data-law="within">ten of the twelve</span> laws, the change inside employers in the share of filings stating a range is matched by at least <span data-law="within-min">three</span> states without a law on the same quarter. California's is the main exception.</p>
+        <figure id="law-based-block">
+          <svg id="law-based" class="law-chart" role="img" aria-label="By quarter, the share of employers whose filings across all states switched to wage ranges, for employers based in California and for all other employers"></svg>
+          <figcaption class="muted">Of employers with at least 15 filings in the year before and in the year from that quarter, at least one of them in the quarter itself, and a range on under 10% of them before: the share whose filings, pooled across all states, went to over 80% ranges in the year from that quarter, with over half in the quarter itself. Based in California means at least half of the prior year's filings were for worksites there. The line marks January 2023.</figcaption>
+        </figure>
+        <p class="more" id="law-based-more">An employer that changes its filings by the same amount in every state at once cancels out of a comparison across states, so it is counted here on its own. Of California-based employers not yet filing ranges, <span data-law="based-first">6.7</span>% switched in the first quarter of 2023 and <span data-law="based-next">5.2</span>% in the second (<span data-law="based-distinct">24</span> employers), against at most <span data-law="based-other-max">2.2</span>% in any other quarter and never more than <span data-law="rest-max">0.8</span>% among other employers. <span data-law="out-enough-cap">Six</span> of the <span data-law="based-distinct">24</span> also had at least 15 filings in the year from their switch for worksites in the comparison states, which never had such a law. Together those <span data-law="out-enough">six</span> stated a range on <span data-law="out-before">4.4</span>% of such filings in the year before and <span data-law="out-after">86.5</span>% in the year from the switch, and <span data-law="out-mostly">five</span> of them, including <span data-law="based-names">Apple, Adobe and ServiceNow</span>, on over 80%. At the other eleven laws, in the quarters that can be observed, employers based in the law's place made at most <span data-law="based-elsewhere-max">two</span> such switches. The split by where an employer is based was made after seeing the data, and New York City's and Washington's laws began in the same three months, so this describes the filings and does not test a law.</p>
+      </div>
+
+      <div class="law-block" id="law-case-block">
+        <div>
+          <h3>One employer, two places</h3>
+          <p>Before California's law took effect, <span data-law="case-employer">Wal-Mart Associates, Inc.</span> stated a range on <span data-law="case-pre-share">0</span>% of its <span data-law="case-pre-n">3,621</span> filings for California worksites. In the first half of 2023, <span data-law="case-first-share">88</span>% did, and after that nearly all. Its <span data-law="case-else-n">13,792</span> filings for all other states combined never went above <span data-law="case-else-max">5.6</span>% in any half year. Among employers that switched in a law's place while their filings for other states, taken together, stayed under 20% ranges, it has the most filings in that place in the year after.</p>
+        </div>
+        <figure>
+          <svg id="law-case" class="law-chart" role="img" aria-label="Share of one employer's filings stating a wage range, by half year, for its California worksites and for all other states combined"></svg>
+          <figcaption class="muted">Share of filings that state a wage range, by half year of receipt. The line marks January 2023. Half years with fewer than 20 filings are left out.</figcaption>
+        </figure>
+      </div>
+
+      <div class="law-wide">
+        <h3>Twelve laws, inside each employer</h3>
+        <p class="measure">Each estimate compares the same employer, filing for the same occupation in the same quarter, in the law's place and in states that never had such a law. The yardstick is a made-up law: a state without one, measured as if it had begun one in the same quarter. For <span data-law="within">ten of the twelve</span> laws, at least <span data-law="within-min">three</span> made-up laws moved as far in the same direction. California's rise of <span data-law="ca-effect">5.8</span> points is larger than the rise at any of the <span data-law="ca-sq-n">33</span> made-up laws on its quarter, the largest of which was <span data-law="ca-sq-high">2.6</span>. It falls to <span data-law="ca-without">1.7</span> without its most influential employer, <span data-law="ca-top">Wal-Mart Associates, Inc.</span>, and to <span data-law="ca-fixed">3.7</span> holding the mix of employers and occupations fixed.<span data-law="other-beyond"> Vermont's fall of 3.1 points is also beyond every made-up law on its quarter, on 12 employers seen on both sides.</span></p>
+        <figure class="law-dots-fig">
+          <svg id="law-dots" class="law-chart" role="img" aria-label="For each of the twelve laws, its estimate for the share of filings stating a range, beside the same estimate at made-up laws in states without one on the same quarter"></svg>
+          <figcaption class="muted">Each law's estimate for the share of filings stating a range, in points, beside the same estimate at every made-up law on its quarter. A larger dot rests on more employers.</figcaption>
+        </figure>
+        <p class="measure">With no matching at all, <span data-law="ca-raw-before">32.6</span>% of California filings stated a range in the year before the law and <span data-law="ca-raw-after">39.3</span>% in the year after, while the comparison states went from <span data-law="cmp-raw-before">34.1</span>% to <span data-law="cmp-raw-after">33.6</span>%. Of the <span data-law="eligible">1,260</span> employer-place pairs with at least 15 filings in a law's place in the year before and in the year after, one of them in its first quarter, <span data-law="under10">1,016</span> (<span data-law="under10-share">80.6</span>%) changed that share by under ten points, against <span data-law="fake-under10-share">85.5</span>% around made-up laws. In California <span data-law="ca-rose">78</span> pairs rose by ten points or more and <span data-law="ca-fell">42</span> fell; at the other eleven laws <span data-law="rest-rose">63</span> rose and <span data-law="rest-fell">61</span> fell.</p>
+        <p class="measure">Where a law took effect, <span data-law="sw-real">1.8</span>% of those pairs switched to ranges in its first quarter (a range on under 10% of filings in the year before, over 80% in the year from it and over half in that quarter), against <span data-law="sw-fake">0.5</span>% under made-up laws, weighted to the same mix of quarters, and <span data-law="sw-ca">20</span> of the <span data-law="sw-total">23</span> switches were in California. Only <span data-law="sw-elig-else">6</span> were by employers that also filed steadily in a state without a law, and <span data-law="sw-also">5</span> of them switched there too.</p>
+        <p class="measure muted">Below, the gap between the law's place and the comparison states in the share of filings with a range, by quarter: the eight quarters before each law and the eight from its first quarter, where the data reach.</p>
+        <div class="multiples" id="law-multiples"></div>
+        <div class="frame law-table-frame"><table class="data" id="law-table" aria-label="Estimates for each law"></table></div>
+        <p class="note muted">Points for the range share; log points times 100, close to percent, for wages. Intervals are pointwise 95% intervals from resampling employers; they hold each quarter's shocks fixed, so they understate uncertainty about the laws, and across twelve places some will exclude zero by chance. The data cannot say why an employer switched. The matched gap in the offered wage shows no consistent change. The matched gap in the wage over the prevailing wage fell after the four earliest laws and changed little after most later ones<span data-law="markup-outside">; Hawaii's, the one estimate beyond every made-up law on its quarter, rests on 18 employers seen on both sides</span>. Design, every estimate and every check: <a href="https://github.com/SimplyDose/rung/blob/main/docs/LAWS.md">docs/LAWS.md</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ladders">
+    <div class="shell">
+      <div class="section-head">
+        <h2>The ladder at one employer</h2>
+        <p class="lead measure">Each rung is a job level named in the employer's own filings. The figure on each riser is the pay step from the median of one level to the median of the next level with enough filings. Select a rung to list the filings behind it.</p>
+      </div>
+      <div class="controls">
+        <label class="field"><span>Employer</span>
+          <span class="combo"><input id="employer-input" role="combobox" aria-expanded="false" aria-controls="employer-options" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search employers">
+          <ul id="employer-options" role="listbox" hidden></ul></span>
+        </label>
+        <label class="field"><span>Job family</span><select id="family-select"></select></label>
+      </div>
+      <figure class="frame">
+        <div class="figure-head">
+          <div><strong id="ladder-employer"></strong><span class="muted" id="ladder-family"></span></div>
+          <span class="muted num" id="ladder-n"></span>
+        </div>
+        <p class="reading" id="ladder-reading"></p>
+        <svg id="main-ladder" class="ladder" role="group" aria-label="Pay ladder for the selected employer"></svg>
+        <table class="data" id="ladder-table" aria-label="Ladder values"></table>
+      </figure>
+      <div class="tools"><button class="btn btn-secondary" id="ladder-link">Copy link to this ladder</button><button class="btn btn-secondary" id="ladder-csv">Download filings (CSV)</button></div>
+      <p class="note muted" id="ladder-note" hidden></p>
+      <p class="note muted">An employer has a ladder only where two levels of one job family each have 10 filings. Microsoft, Apple and Meta do not meet that rule in these filings; they still appear under Positions.</p>
+    </div>
+  </section>
+
+  <section class="section" id="compare">
+    <div class="shell">
+      <div class="section-head">
+        <h2>The same job at <span id="compare-count">124</span> employers</h2>
+        <p class="lead measure">The same job family at every employer that files levels for it. Each line runs from the first level an employer files to the last, with a mark at every level in between. Employers file different levels, so compare marks for the same level, not line ends. Select a row to open that ladder and read its levels.</p>
+      </div>
+      <div class="controls">
+        <label class="field"><span>Job family</span><select id="compare-family"></select></label>
+        <label class="field narrow"><span>Order by</span><select id="compare-sort"><option value="top">Top level pay</option><option value="first">First level pay</option><option value="rise">Rise, first to last</option></select></label>
+      </div>
+      <p class="legend muted"><span class="key first"></span>first level filed <span class="key mid"></span>levels between <span class="key top"></span>last level filed <span class="key ring"></span>first level, employer files range floors</p>
+      <figure class="frame">
+        <svg id="compare-chart" class="compare" role="group" aria-label="Pay ladders for one job family across employers"></svg>
+        <button class="btn btn-secondary more" id="compare-more" hidden>Show all employers</button>
+      </figure>
+      <p class="note muted">Median offered base wage at each level. A dashed ring marks a ladder where at least half of the filings state a wage range; each of those counts at the bottom of its range. An asterisk marks a ladder with a step below −10% or above 60%, a threshold for review; these sort last when ordered by rise.</p>
+    </div>
+  </section>
+
+  <section class="section" id="positions">
+    <div class="shell">
+      <div class="section-head">
+        <h2>Which employers pay more for the same position?</h2>
+        <p class="lead measure">Choose a job title and, if you like, a place. Employers are ranked by the median base wage they offered.<span class="hide-m"> The bar spans the middle half of their filings.</span></p>
+      </div>
+      <div class="controls">
+        <label class="field"><span>Job title</span>
+          <span class="combo"><input id="title-input" role="combobox" aria-expanded="false" aria-controls="title-options" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search job titles">
+          <ul id="title-options" role="listbox" hidden></ul></span>
+        </label>
+        <label class="field"><span>Worksite</span><select id="location-select"></select></label>
+        <label class="field narrow"><span>Minimum filings</span><select id="min-n"><option>5</option><option selected>10</option><option>25</option><option>50</option></select></label>
+      </div>
+      <div class="frame">
+        <div class="figure-head">
+          <div><strong id="position-title"></strong><span class="muted" id="position-where"></span></div>
+          <span class="muted num" id="position-n"></span>
+        </div>
+        <table class="data rank" id="position-table" aria-label="Employers ranked by median offered wage"></table>
+        <button class="btn btn-secondary more" id="position-more" hidden>Show more employers</button>
+      </div>
+      <div class="tools"><button class="btn btn-secondary" id="position-link">Copy link to this ranking</button><button class="btn btn-secondary" id="position-csv">Download filings (CSV)</button></div>
+    </div>
+  </section>
+
+  <section class="section" id="context">
+    <div class="shell prose-grid">
+      <div class="section-head">
+        <h2>Where this fits</h2>
+        <p class="lead">Rung is a small, public attempt at two kinds of pay transparency that the evidence so far finds more favorable to workers than disclosing coworkers' pay.</p>
+      </div>
+      <div class="prose">
+        <p>A recent review of the evidence separates three kinds of pay transparency (Cullen 2024). <em>Horizontal</em> transparency shows what coworkers at the same level earn. <em>Vertical</em> transparency shows pay at the levels above. <em>Cross-firm</em> transparency shows what other employers pay for the same work. The review finds that horizontal policies have narrowed pay gaps but lowered average wages and sharpened peer comparisons, while the vertical and cross-firm kinds address broader information frictions in the labor market.</p>
+        <p>The Positions view is cross-firm: for one job title, which employers offered more. There is a reason to think this is not already known. German workers asked about pay at other employers anchored on their own wage, and those at low-paying firms underestimated wages elsewhere (Jäger et al. 2024). The Ladders view is vertical: at one employer, what the next level is filed at. Rung is not built for horizontal comparison, but it is not free of it: each rung lists the individual filed wages behind it, without names.</p>
+        <p>The vertical view has a specific motivation. In a field experiment with 2,060 employees of a commercial bank in Southeast Asia, employees underestimated the average salary of their managers by 14.1%, and those who learned that managers a few promotions away earned more than they thought expected higher pay themselves and worked longer hours (Cullen and Perez-Truglia 2022). That study measured beliefs about a manager several promotions up. It did not measure beliefs about one promotion, and Rung does not measure beliefs at all. It only puts the level-to-level figure where a worker could find it.</p>
+        <p>The size of the step has a classic comparison. In the personnel records of one U.S. firm, average salary was 18% higher at the second level than at the first and 23% higher at the third than at the second, while promotion added about six percentage points to real wage growth relative to employees who stayed at their level (Baker, Gibbs, and Holmstrom 1994, Table VI). Rung's median step of <span data-meta="step-median">17.1</span>% is the first kind of number, a gap between levels in one year. It should not be read as the second.</p>
+        <p>The review also names a question the filings can start on: researchers were "awaiting data on the effects in New York City, California, and Washington" (Cullen 2024). In Colorado, the law raised the share of job postings with salary information by 30 percentage points (Arnold, Quach, and Taska 2025). The filings show the other side. Around ten of the twelve laws studied here, the change in how often employers state a range is matched by states without a law. Around California's, about two dozen employers based there switched to ranges, a few of them among the largest filers, and most of those with enough filings in states without a law stated ranges on most of them in the following year. A comparison across states cannot see a change that is the same everywhere. Whether a law that covers one state changes how a national employer files everywhere is a question these filings raise and cannot settle.</p>
+        <p>The filings also show how wide pay is inside a level. Within a rung, the middle half of filed wages spans <span data-meta="spread-rung">13.5</span>% from bottom to top, close to the size of the step to the next rung. In the median ladder, <span data-meta="between-share">39.5</span>% of the variation in log wages lies between levels and the rest inside them. These are levels inside one parsed job family, and filed minimums. The ladders do not connect a family of engineers to the family of their managers, so this says nothing about the far larger gaps to managers.</p>
+        <p>The same review notes that internal pay grids let employees see the earnings path inside their own organization, and that direct evidence on what such grids cause is still missing. The ladders here are a partial outside reconstruction of pay by level at <span data-meta="ladder-employers">271</span> employers: base wages offered to visa workers, with only two levels in most ladders. Whether a ladder assembled from filings is close enough to the real grid to change what workers expect is an open question this page cannot answer. Comparing these ladders with employers' own posted ranges or payroll data would be the first check.</p>
+        <p class="refs first">Arnold, David, Simon Quach, and Bledi Taska. 2025. "The Impact of Pay Transparency in Job Postings on the Labor Market." NBER Working Paper 34480.</p>
+        <p class="refs">Baker, George, Michael Gibbs, and Bengt Holmstrom. 1994. "The Internal Economics of the Firm: Evidence from Personnel Data." <i>Quarterly Journal of Economics</i> 109 (4): 881–919.</p>
+        <p class="refs">Cullen, Zoë. 2024. "Is Pay Transparency Good?" <i>Journal of Economic Perspectives</i> 38 (1): 153–80.</p>
+        <p class="refs">Cullen, Zoë, and Ricardo Perez-Truglia. 2022. "How Much Does Your Boss Make? The Effects of Salary Comparisons." <i>Journal of Political Economy</i> 130 (3): 766–822.</p>
+        <p class="refs">Jäger, Simon, Christopher Roth, Nina Roussille, and Benjamin Schoefer. 2024. "Worker Beliefs About Outside Options." <i>Quarterly Journal of Economics</i> 139 (3): 1505–56.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="method">
+    <div class="shell">
+      <div class="section-head">
+        <h2>Method</h2>
+        <p class="lead measure">The fiscal year 2026 figures are computed by code from four public files, with one command that takes about forty seconds. The pay-range law study uses all 28 quarterly files for fiscal years 2020 to 2026 and its own command, about two minutes. The code, the kept filings and the tests are <a href="https://github.com/SimplyDose/rung">on GitHub</a>.</p>
+      </div>
+      <div class="method">
+        <div>
+          <h3>Source</h3>
+          <p>Labor Condition Application disclosure data, fiscal year 2026, published by the U.S. Department of Labor's Office of Foreign Labor Certification. An employer files one before hiring, extending or amending the terms of a worker on an H-1B, H-1B1 or E-3 visa, and must state the job title, the worksite and the wage it will pay.</p>
+          <table class="data" id="source-table" aria-label="Source files"></table>
+        </div>
+        <div>
+          <h3>From raw rows to kept filings</h3>
+          <table class="data" id="filter-table" aria-label="Filter counts"></table>
+        </div>
+        <div>
+          <h3>Does the headline depend on how filings are counted?</h3>
+          <table class="data" id="robust-table" aria-label="Median step under other counting choices"></table>
+        </div>
+        <div>
+          <h3>The twelve pay-range laws</h3>
+          <p>Each requires pay information in covered job postings. Dates were checked against the law text or the official agency page.</p>
+          <table class="data" id="law-sources" aria-label="Pay-range laws and their sources"></table>
+        </div>
+        <div>
+          <h3>Is the level order right?</h3>
+          <p>Levels are read from job titles, which could be wrong. <span data-meta="level-reported">89.4</span>% of filings also report a wage level from I to IV that the employer assigns under Department of Labor rules, and the ladders are not built from that field. If the title order is right, the upper rung of a step should carry the higher average wage level.</p>
+          <table class="data" id="order-table" aria-label="Level order check"></table>
+          <p class="note muted">The check is not fully independent of the wage: for a filing equal to its reported prevailing wage, the wage usually follows from the wage level. Using only filings above the prevailing wage, the upper rung has the higher level on <span data-meta="order-above-share">90.9</span>% of the <span data-meta="order-above-n">526</span> steps that can still be tested.</p>
+        </div>
+        <div>
+          <h3>Rules</h3>
+          <ul>
+            <li><strong>Wage.</strong> The offered base wage on the filing (the lower bound when a range is given), converted to a year: hourly × 2,080, weekly × 52, biweekly × 26, monthly × 12. Annual values under $20,000 or over $2,000,000 are treated as entry errors and dropped.</li>
+            <li><strong>Employer.</strong> Filings are grouped by the employer's federal tax ID (FEIN) and shown under its most common name. Separate legal entities of one group stay separate. The published data carries a project-made ID in place of the tax ID.</li>
+            <li><strong>Level.</strong> Read from the job title: a seniority word (Junior, Associate, Senior, Lead, Staff, Senior Staff, Principal, Senior Principal, Distinguished) or a number (I to VI, 1 to 6). The rest of the title is the job family. Levels are ordered by one fixed rule, not by each employer's own scheme.</li>
+            <li><strong>Rung.</strong> A level with at least 10 filings at one employer. A ladder needs two rungs.</li>
+            <li><strong>Step.</strong> Median of the upper rung ÷ median of the lower rung − 1.</li>
+            <li><strong>Position page.</strong> A normalized job title with at least 30 filings and at least two employers that can be listed. An employer is listed with 5 or more filings. Unless you choose a minimum, the page uses 10 where that ranks at least two employers at the worksite shown, and 5 otherwise.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Limits</h3>
+          <ul>
+            <li>These are jobs in applications for visa workers decided in one fiscal year, with the status Certified or Certified - Withdrawn. Some withdrawn cases were first certified in an earlier year. They lean toward technology, finance, consulting, medicine and universities, and are not a sample of all jobs.</li>
+            <li>A filing is an attestation, not a payroll record. The wage is the minimum the employer commits to pay, a case requests positions and not people, and a certified filing is not yet a visa or a hire.</li>
+            <li>Base wage only. Bonuses and equity are not on the filing.</li>
+            <li><span data-meta="at-pw">32.8</span>% of filings equal their reported prevailing wage after rounding to the dollar. Without them the median step is <span data-meta="rob-pw">17.7</span>%.</li>
+            <li><span data-meta="range-share">31.0</span>% of filings state a wage range, and this page uses the bottom of it. A row or ladder is marked when at least half of the filings shown state a range.</li>
+            <li>A step compares two levels at one point in time. It is not one person's raise.</li>
+            <li><span data-meta="far-above">3,458</span> filings state a wage more than three times their own reported prevailing wage. Some are yearly amounts filed with a monthly or biweekly unit. They are kept as filed and appear in the filing lists; without them the median step is <span data-meta="rob-far">17.1</span>%.</li>
+            <li><span data-meta="multi-ws">40.9</span>% of filings list more than one worksite and this page reads one. Levels at one employer can also be filed in different cities, which moves the step. Single-worksite cases alone give <span data-meta="rob-ws">17.1</span>%.</li>
+            <li>Ladders cover a small part of the data: <span data-meta="cover-ladder">14.9</span>% of filings sit on one, and <span data-meta="cover-two">70.2</span>% of ladders have only two levels.</li>
+            <li>A rung needs 10 filings, so a step can skip a level that exists but is rarely filed. Steps below −10% or above 60% are marked with an asterisk for review; the mark does not say why.</li>
+            <li>Job titles are normalized by rule, and no error rate for the rules has been measured. A title the rules misread lands in the wrong family; the filings list under each number shows what was counted.</li>
+            <li>The filings are public records that the Department of Labor publishes with employer names. This page adds no worker names. Its tables, filing lists and downloads show a group only when it has at least five filings (ten for a rung). The data files the page loads also hold smaller groups inside the titles and ladders it publishes; the complete set of kept cases is the parquet file in the repository.</li>
+            <li>One fiscal year. H-1B rules changed during it, and one year of filings cannot separate those changes from normal patterns.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="shell">
+    <div class="cols">
+      <div><a class="brand" href="#top">Rung</a></div>
+      <div><a href="#steps">All steps</a><a href="#laws">Pay-range laws</a><a href="#ladders">Ladders</a><a href="#compare">Across employers</a><a href="#positions">Positions</a></div>
+      <div><a href="#context">Research</a><a href="#method">Method</a><a href="data/meta.json">Build record</a><a href="https://www.dol.gov/agencies/eta/foreign-labor/performance" rel="noopener">Source data at dol.gov</a><a href="https://github.com/SimplyDose/rung" rel="noopener">Code and data on GitHub</a></div>
+    </div>
+    <div class="bottom"><span>Data: U.S. Department of Labor, public domain. Cite as: Munger, Joshua. 2026. <i>Rung: Pay by Position and Level from Labor Condition Applications, FY2026.</i></span><span>Built by Joshua Munger</span></div>
+  </div>
+</footer>
+
+<dialog id="receipts" aria-labelledby="receipts-title">
+  <div class="dialog-head">
+    <div><h3 id="receipts-title"></h3><p class="muted" id="receipts-sub"></p></div>
+    <button class="btn btn-secondary" id="receipts-close">Close</button>
+  </div>
+  <div class="dialog-body"><table class="data" id="receipts-table" aria-label="Filings behind this number"></table></div>
+  <p class="muted dialog-foot">Each case number is a row in the Department of Labor files listed under Method. Search the file for the number to check it.</p>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+{
+ "sources": [
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q1.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q1.xlsx",
+   "page": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "sha256": "f0ddd57b2ccd668dba774b73060c26ea5a2dffbd21d6073b42df1bc291660727",
+   "bytes": 60623403,
+   "rows": 82477
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q2.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q2.xlsx",
+   "page": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "sha256": "f83934abf4c9d7d58380def574dbbc153769dbfd5340c60870dcca8583843eb5",
+   "bytes": 81161043,
+   "rows": 121912
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q3.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q3.xlsx",
+   "page": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "sha256": "9bb7750ad32762b132f939e935052ba162c0979a578e97e42d1366c5e1308da3",
+   "bytes": 122427255,
+   "rows": 230263
+  },
+  {
+   "file": "LCA_Disclosure_Data_FY2026_Q4.xlsx",
+   "url": "https://www.dol.gov/media/LCA_Disclosure_Data_FY2026_Q4.xlsx",
+   "page": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+   "sha256": "525a090def156e650a33797dde22bcb2307f51bf6b1b46a52ef84cb01af67c03",
+   "bytes": 80152538,
+   "rows": 119207
+  }
+ ],
+ "filter_counts": {
+  "rows_read": 553859,
+  "kept": 530264,
+  "dropped_part_time": 10815,
+  "dropped_not_certified": 12115,
+  "dropped_wage_implausible": 413,
+  "dropped_no_title_or_employer": 252
+ },
+ "thresholds": {
+  "min_title_filings": 30,
+  "min_ranked_filings": 5,
+  "min_rung_filings": 10,
+  "min_rungs": 2
+ },
+ "status_counts": {
+  "Certified - Withdrawn": 35638,
+  "Certified": 494626
+ },
+ "wage_level_reported_share": 89.4,
+ "totals": {
+  "filings": 530264,
+  "employers": 59048,
+  "titles": 828,
+  "ladder_employers": 271,
+  "shared_families": 15,
+  "ladders": 541,
+  "steps": 740
+ },
+ "steps": {
+  "p25": 11.8,
+  "median": 17.1,
+  "p75": 23.6,
+  "median_interval_95": [
+   16.2,
+   18.0
+  ],
+  "share_negative": 4.5,
+  "share_flagged": 2.6,
+  "histogram_5pt_bins": [
+   [
+    -20,
+    9
+   ],
+   [
+    -15,
+    2
+   ],
+   [
+    -10,
+    5
+   ],
+   [
+    -5,
+    17
+   ],
+   [
+    0,
+    53
+   ],
+   [
+    5,
+    63
+   ],
+   [
+    10,
+    141
+   ],
+   [
+    15,
+    175
+   ],
+   [
+    20,
+    109
+   ],
+   [
+    25,
+    64
+   ],
+   [
+    30,
+    42
+   ],
+   [
+    35,
+    29
+   ],
+   [
+    40,
+    12
+   ],
+   [
+    45,
+    3
+   ],
+   [
+    50,
+    6
+   ],
+   [
+    55,
+    2
+   ],
+   [
+    60,
+    2
+   ],
+   [
+    65,
+    1
+   ],
+   [
+    70,
+    3
+   ],
+   [
+    75,
+    0
+   ],
+   [
+    80,
+    2
+   ]
+  ]
+ },
+ "range_filings_share": 31.0,
+ "robustness": [
+  {
+   "variant": "As published",
+   "median": 17.1,
+   "steps": 740
+  },
+  {
+   "variant": "Certified only (drop Certified - Withdrawn)",
+   "median": 17.3,
+   "steps": 686
+  },
+  {
+   "variant": "Midpoint of the wage range where its top passes validation",
+   "median": 17.2,
+   "steps": 740
+  },
+  {
+   "variant": "Salaried filings only (drop hourly)",
+   "median": 17.1,
+   "steps": 724
+  },
+  {
+   "variant": "Single-position cases only",
+   "median": 17.0,
+   "steps": 685
+  },
+  {
+   "variant": "Drop amended petitions",
+   "median": 17.0,
+   "steps": 604
+  },
+  {
+   "variant": "New employment only",
+   "median": 19.6,
+   "steps": 153,
+   "same_steps_as_published": 18.7,
+   "same_steps_n": 153
+  },
+  {
+   "variant": "Drop filings equal to the reported prevailing wage",
+   "median": 17.7,
+   "steps": 473
+  },
+  {
+   "variant": "Drop filings above three times the reported prevailing wage",
+   "median": 17.1,
+   "steps": 738
+  },
+  {
+   "variant": "Single-worksite cases only",
+   "median": 17.1,
+   "steps": 380
+  },
+  {
+   "variant": "Rungs need 20 filings, not 10",
+   "median": 17.9,
+   "steps": 312
+  },
+  {
+   "variant": "Both rungs in the same first-listed worksite city",
+   "median": 16.9,
+   "steps": 556
+  },
+  {
+   "variant": "Same city, single-worksite cases only",
+   "median": 16.6,
+   "steps": 293
+  },
+  {
+   "variant": "Consecutive numbered levels only",
+   "median": 16.6,
+   "steps": 190
+  },
+  {
+   "variant": "Drop steps below \u221210% or above 60%",
+   "median": 17.1,
+   "steps": 721
+  }
+ ],
+ "at_prevailing_share": 32.8,
+ "far_above_prevailing": 3458,
+ "multi_worksite_share": 40.9,
+ "grid": {
+  "steps": 740,
+  "wage_step_median": 17.1,
+  "floor_step_median": 18.4,
+  "correlation": 0.65,
+  "gap_median": 0.0,
+  "abs_gap_median": 5.2,
+  "within_5_points_share": 48.8,
+  "steps_all_at_floor": 43,
+  "by_share_at_floor": [
+   {
+    "at_floor_from": 0,
+    "at_floor_to": 6,
+    "steps": 246,
+    "wage_step_median": 16.9,
+    "floor_step_median": 18.9,
+    "abs_gap_median": 8.3,
+    "within_5_points_share": 32.9
+   },
+   {
+    "at_floor_from": 6,
+    "at_floor_to": 46,
+    "steps": 247,
+    "wage_step_median": 17.0,
+    "floor_step_median": 20.1,
+    "abs_gap_median": 7.8,
+    "within_5_points_share": 35.2
+   },
+   {
+    "at_floor_from": 46,
+    "at_floor_to": 100,
+    "steps": 247,
+    "wage_step_median": 17.4,
+    "floor_step_median": 17.3,
+    "abs_gap_median": 0.0,
+    "within_5_points_share": 78.1
+   }
+  ]
+ },
+ "spread": {
+  "rungs": 1281,
+  "rung_spread_median": 13.5,
+  "ladders": 540,
+  "between_share": [
+   20.2,
+   39.5,
+   58.4
+  ]
+ },
+ "coverage": {
+  "filings_on_a_ladder_share": 14.9,
+  "two_rung_ladders_share": 70.2
+ },
+ "level_order_check": {
+  "agree": 633,
+  "tie": 41,
+  "disagree": 28,
+  "untested": 38,
+  "agree_share": 90.2
+ },
+ "level_order_check_above_prevailing": {
+  "agree": 478,
+  "tie": 24,
+  "disagree": 24,
+  "untested": 214,
+  "agree_share": 90.9
+ }
+}
