@@ -1,8 +1,16 @@
 # Rung
 
-Which employers pay more for which position, and how big the pay step is between levels.
+**Live site: https://simplydose.github.io/rung/**
 
-Rung is a static website built from 530,264 Labor Condition Applications that the U.S. Department of Labor decided in fiscal year 2026 with the status Certified or Certified - Withdrawn (full-time positions). It shows three things:
+What does the next job level pay, and which employers pay more for the same position?
+
+Rung answers that from public records. It is a static website built from 530,264 Labor Condition Applications, the wage filings U.S. employers make for H-1B, H-1B1 and E-3 workers. It uses the full-time filings the Department of Labor decided in fiscal year 2026 with the status Certified or Certified - Withdrawn.
+
+The raw files had 553,859 rows. Four recorded filters removed 23,595 of them: 12,115 not certified, 10,815 part-time, 413 with an implausible wage and 252 with no job title or employer. Employer names and job titles are free text, so the same employer and the same job appear under many spellings; `pipeline/rules.py` groups them, and `tests/test_rules.py` checks those rules against known answers.
+
+![The Rung home page: one line for each employer and job family, with one ladder's levels and pay steps labeled](docs/assets/rung.png)
+
+It shows three things:
 
 1. **Positions.** For a normalized job title and a worksite, employers ranked by the median base wage they filed.
 2. **Ladders.** For an employer and a job family, each level as a rung, with the percentage pay step from one level to the next.
@@ -22,6 +30,8 @@ uv pip install --python .venv/bin/python -r requirements.txt   # pinned versions
 .venv/bin/python -m pytest -q tests        # rule tests, plus checks of the built data
 python3 -m http.server 8791 --directory site
 ```
+
+No `uv`? Use `python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt` for the first two lines.
 
 **From a clone alone.** The repository includes `data/work/filings.parquet`, the 530,264 kept filings after the filters, and `data/work/sources.json`, the file hashes and the count each filter removed. With only those, the build re-parses every job title and reproduces every file under `site/data/` except `laws.json`, which the law study rebuilds from its own committed counts (below).
 
