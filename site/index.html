@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rung: what the next level pays</title>
 <meta name="description" content="Pay by job level and employer in certified U.S. Department of Labor wage filings, and what changed in those filings around twelve state and city pay-range laws.">
+<link rel="canonical" href="https://simplydose.app/rung/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M2 17h5v-5h5V7h6' fill='none' stroke='%230a5c70' stroke-width='2.5' stroke-linecap='square'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=zodiak@400&display=swap">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -120,7 +120,7 @@
         <p class="measure">Where a law took effect, <span data-law="sw-real">1.8</span>% of those pairs switched to ranges in its first quarter (a range on under 10% of filings in the year before, over 80% in the year from it and over half in that quarter), against <span data-law="sw-fake">0.5</span>% under made-up laws, weighted to the same mix of quarters, and <span data-law="sw-ca">20</span> of the <span data-law="sw-total">23</span> switches were in California. Only <span data-law="sw-elig-else">6</span> were by employers that also filed steadily in a state without a law, and <span data-law="sw-also">5</span> of them switched there too.</p>
         <p class="measure muted">Below, the gap between the law's place and the comparison states in the share of filings with a range, by quarter: the eight quarters before each law and the eight from its first quarter, where the data reach.</p>
         <div class="multiples" id="law-multiples"></div>
-        <div class="frame law-table-frame"><table class="data" id="law-table" aria-label="Estimates for each law"></table></div>
+        <div class="frame law-table-frame" tabindex="0" role="region" aria-label="Estimates for each law"><table class="data" id="law-table" aria-label="Estimates for each law"></table></div>
         <p class="note muted">Points for the range share; log points times 100, close to percent, for wages. Intervals are pointwise 95% intervals from resampling employers; they hold each quarter's shocks fixed, so they understate uncertainty about the laws, and across twelve places some will exclude zero by chance. The data cannot say why an employer switched. The matched gap in the offered wage shows no consistent change. The matched gap in the wage over the prevailing wage fell after the four earliest laws and changed little after most later ones<span data-law="markup-outside">; Hawaii's, the one estimate beyond every made-up law on its quarter, rests on 18 employers seen on both sides</span>. Design, every estimate and every check: <a href="https://github.com/SimplyDose/rung/blob/main/docs/LAWS.md">docs/LAWS.md</a>.</p>
       </div>
     </div>
