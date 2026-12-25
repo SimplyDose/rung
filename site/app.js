@@ -682,7 +682,7 @@ function renderPosition() {
   const table = $("position-table");
   table.innerHTML = ranked.length === 0
     ? `<tbody><tr><td>No employer has ${minN} or more filings for this title here. Lower the minimum or choose all worksites.</td></tr></tbody>`
-    : `<thead><tr><th></th><th>Employer</th><th class="r">Filings</th><th class="r">Median</th><th class="hide-m">Middle half of filings, ${usd(lo)} to ${usd(hi)}</th></tr></thead><tbody>` +
+    : `<thead><tr><th aria-label="Rank"></th><th>Employer</th><th class="r">Filings</th><th class="r">Median</th><th class="hide-m">Middle half of filings, ${usd(lo)} to ${usd(hi)}</th></tr></thead><tbody>` +
       ranked.slice(0, limit).map((r) => `<tr tabindex="0" data-e="${r.e}"><td class="pos">${r.rank}</td><td>${esc(position.employers[r.e])}${r.rangeMajority ? ` <span class="tag" title="At least half of these filings state a wage range. Each of those counts at the bottom of its range.">range floor</span>` : ""}</td><td class="r">${int(r.g.length)}</td><td class="r">${usd(r.med)}</td><td class="hide-m"><div class="bar" title="${usd(r.p25)} to ${usd(r.p75)}"><i style="left:${pct(r.p25)}%;width:${Math.max(pct(r.p75) - pct(r.p25), 0.5)}%"></i><b style="left:${pct(r.med)}%"></b></div></td></tr>`).join("") + `</tbody>`;
   $("position-more").hidden = ranked.length <= limit;
   table.querySelectorAll("tr[tabindex]").forEach((tr) => {
